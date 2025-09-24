@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="cinnamon_roll" size="100.000000 164.580154" />
+    <ImageTarget name="nipz_pizza" size="100.000000 164.481705" />
+    <ImageTarget name="fish_chips" size="100.000000 162.762756" />
+    <ImageTarget name="choco_almond_donut" size="100.000000 166.616089" />
+    <ImageTarget name="cheeseburger" size="100.000000 161.940292" />
+    <ImageTarget name="bbq_wings" size="100.000000 162.704315" />
+  </Tracking>
+</QCARConfig>
